@@ -1,0 +1,105 @@
+body{font-family: Arial; /*Define a fonte do texto*/
+     background: #000000; /*Cor de fundo(Cinza Claro)*/
+     margin: 0; /*Remove as margens padrão do navegador*/
+}
+  /* Container estilo celular*/
+
+.container{
+    max-width: 420px;/*linita a largura*/
+    margin: auto; /*Centralizar*/
+    padding: 0 10px; /*espaço lateral para não grudar nas bordas*/
+}
+
+/*TOPO: Estiliza o cabeçalho azul no topo*/
+.topo{
+      background: #993399;
+      color: #f0f2f5;
+      padding: 20px; /*Espaçamento interno para não grudar nas bordas.*/
+      border-bottom-left-radius: 20px; /*Arredonda canto inferior esquerdo*/
+      border-bottom-right-radius: 20px;  /*Arredonda canto inferior direito*/
+} 
+
+.saldo{
+   background:#993399;
+   color: white;
+   margin: 20px 0;/*espaço encima e embaixo*/
+   padding: 20px;
+   border-radius: 15px; /*Bordas arredondas*/
+
+    
+    display: flex;/* Ativa o Flexbox*/
+    justify-content: space-between;/* Separa texto e valor*/
+    align-items: center;
+
+}
+
+.acoes{
+    /*Flexbox*/
+    display: flex;
+    gap: 10px; /*Espaço entre botões*/
+    margin: 20px;
+}
+
+button{
+    flex: 1; /*divide espaço igualmente*/
+    padding: 15px; /*altura interna do botão "toque mais facil"*/
+    background: #f0f2f5;
+    color:#993399;
+    border: none; /*Remove a borda padrao do sistema*/
+    border-radius: 10px; /*Cantos levemente arredondados*/
+    font-weight: bold;/*texto em negrito*/
+    cursor: pointer;/*Muda o mouse para a mãozinha ao passar por cima*/
+}
+
+.transacoes{
+    margin-bottom: 20px;  /*espaço abaixo do bloco*/
+}
+
+.item{
+    background: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex; /*flexbox*/
+    justify-content: space-between;
+}   
+
+.card{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/*BLOCO DE DICA */
+.destaque {
+      background: #fdf2ff; /*fundo levemente roxo para destacar*/
+      border: 1px solid #e5b8ff; /*borda suave*/
+}
+
+
+/*Responsividade para celular*/
+
+@media (max-width: 600px) {/* define que as regras serão aplicadas em ecrãs com largura maxima de 600pixel que é compatível para celulares*/
+
+ .container { /*Selecione o elemento . container*/
+    max-width: 100%; /*Ocupa toda a largura da tela*/
+}
+ 
+ .acoes{ /*Mudar a direção do Flexbox para coluna fazendo os botões ficarem um por baixo do outro*/
+    flex-direction: column; /*Empilha os botões no celular*/
+    
+ }
+
+ .saldo{
+    flex-direction: column;/*Empilha o saldo e valor*/
+    align-items: flex-start;/*Alinha a esquerda*/
+    gap: 8px; /*espaço entre as linhas*/
+ }
+
+
+ .item{
+    flex-direction: column;/* Empilha descrição e valor*/
+    gap: 4px; /*Espaço entre eles*/
+ } 
+}
